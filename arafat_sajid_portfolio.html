@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#651d2c">
+  <title>Arafat Sajid | Personal Portfolio</title>
+  <style>
+    :root {
+      --wine: #651d2c;
+      --wine-dark: #501522;
+      --cream: #fbf4ee;
+      --card: #fffaf6;
+      --ink: #5d4b4b;
+      --line: #e8d9ce;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 48px;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    .container { width: min(760px, 100%); margin: 0 auto; }
+    .hero {
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 42px 24px;
+      color: #fffaf7;
+      background: linear-gradient(135deg, var(--wine), var(--wine-dark));
+      border-radius: 30px;
+      box-shadow: 0 12px 28px rgba(80, 21, 34, .10);
+    }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(2.1rem, 7vw, 3.25rem); line-height: 1.15; }
+    .hero p { margin: 0; font-size: clamp(1.05rem, 3.5vw, 1.45rem); color: #f3dfe1; }
+    .card {
+      margin-top: 26px;
+      padding: 28px 30px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 27px;
+      box-shadow: 0 5px 18px rgba(70, 40, 35, .025);
+    }
+    h2 { margin: 0 0 20px; padding-bottom: 12px; color: var(--wine); font-size: 1.7rem; border-bottom: 3px solid var(--line); }
+    .card p { margin: 0; font-size: 1.16rem; }
+    ul { margin: 0; padding-left: 25px; }
+    li { margin: 0 0 12px; font-size: 1.12rem; }
+    li:last-child { margin-bottom: 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { padding: 8px 14px; border-radius: 999px; background: #f3e5df; color: var(--wine); font-weight: 700; font-size: .95rem; }
+    .contact a { color: var(--wine); font-weight: 700; text-decoration: none; }
+    footer { text-align: center; padding: 30px 10px 0; color: #8b7773; font-size: .92rem; }
+    @media (max-width: 480px) {
+      body { padding: 18px 16px 36px; }
+      .hero { min-height: 245px; border-radius: 26px; }
+      .card { padding: 24px 22px; margin-top: 20px; border-radius: 24px; }
+      h2 { font-size: 1.45rem; }
+      .card p, li { font-size: 1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Arafat Sajid</h1>
+      <p>Personal Portfolio • Learning, Creativity &amp; Projects</p>
+    </header>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>Hello! I'm Arafat Sajid. Welcome to my personal portfolio. This is a little space where I share my interests, learning journey, goals, and the projects I'm building.</p>
+    </section>
+
+    <section class="card">
+      <h2>Key Highlights &amp; Focus Areas</h2>
+      <ul>
+        <li>Learning web development and creating websites</li>
+        <li>Exploring technology, coding, and creative ideas</li>
+        <li>Improving my skills through practice and new projects</li>
+        <li>Building clean, simple, and responsive web pages</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>My Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">Learning JavaScript</span>
+        <span class="chip">Creative Thinking</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>My Goals</h2>
+      <p>My goal is to become better at coding, make useful projects, and keep learning something new every day.</p>
+    </section>
+
+    <section class="card contact">
+      <h2>Contact</h2>
+      <p>You can add your email or social media links here when you're ready.</p>
+    </section>
+
+    <footer>© 2026 Arafat Sajid • Personal Portfolio</footer>
+  </main>
+</body>
+</html>
